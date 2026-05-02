@@ -1,0 +1,16 @@
+{
+  "name": "taskpulse",
+  "version": "0.2.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "build": "npm install --prefix client && npm run build --prefix client && npm install --prefix server --omit=dev",
+    "start": "node --no-warnings server/src/index.js",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "postinstall": "npm install --prefix server && npm install --prefix client"
+  }
+}

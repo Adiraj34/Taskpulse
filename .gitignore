@@ -1,0 +1,13 @@
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# build output
+client/build/
+
+# local sqlite
+server/taskpulse.db
+server/taskpulse.db-*
